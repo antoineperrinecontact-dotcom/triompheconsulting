@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c0c0c">
+<title>Challenge Janvier : 30 jours avec Antoine Perrine</title>
+<meta name="description" content="30 jours de coaching gratuits pour lancer ta perte de poids. Candidatures du 4 au 25 janvier, à On Air Mondeville et Basic-Fit Pompidou.">
+<link rel="icon" href="img/logo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700&family=Yellowtail&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="tete"><div class="large"><img src="img/logo.png" width="56" height="56" alt="Triomphe"><a href="https://www.instagram.com/antoineperrinee">@antoineperrinee</a></div></header>
+<main>
+<div class="hero">
+ <div class="scene">
+  <h1>-4kg<span class="jours"> en 30 jours</span></h1>
+  <img class="coach" src="img/antoine.webp" width="560" height="830" alt="Antoine, ton coach, les bras croisés" fetchpriority="high">
+ </div>
+ <div class="accroche large">
+  <div class="gratuit">100% gratuit</div>
+  <p>Pendant 30 jours, je t'accompagne pour lancer ta perte de poids. Tu suis le plan, je suis tes progrès.</p>
+  <a class="bouton" href="#candidature" data-ouvrir>Je candidate</a>
+  <p class="detail">Candidatures du 4 au 25 janvier 2027<br>On Air Mondeville et Basic-Fit Pompidou</p>
+ </div>
+</div>
+
+<section><div class="large">
+ <h2>Tu ne pars pas seul.</h2>
+ <ul class="inclus">
+  <li><h3>Programme sur l'appli</h3><p>Tes séances sont prêtes, tu sais quoi faire en arrivant en salle.</p></li>
+  <li><h3>Plan alimentaire</h3><p>Un cadre clair pour chaque jour, à suivre pendant les 30 jours.</p></li>
+  <li><h3>Suivi hebdomadaire</h3><p>On fait le point chaque semaine et on ajuste si besoin.</p></li>
+ </ul>
+</div></section>
+
+<section><div class="large">
+ <h2>Ils l'ont fait. <span class="vif">À ton tour.</span></h2>
+ <div class="resultats">
+  <figure><img src="img/resultat-1.webp" width="720" height="702" loading="lazy" alt="Cliente de profil, avant et après son coaching"><figcaption><span>Avant</span><span>Après</span></figcaption></figure>
+  <figure><img src="img/resultat-2.webp" width="720" height="702" loading="lazy" alt="Client de face, avant et après son coaching"><figcaption><span>Avant</span><span>Après</span></figcaption></figure>
+  <figure><img src="img/resultat-3.webp" width="720" height="702" loading="lazy" alt="Client de face, avant et après son coaching"><figcaption><span>Avant</span><span>Après</span></figcaption></figure>
+ </div>
+ <p class="note">Ces résultats ont été obtenus sur une durée plus longue que 30 jours. L'objectif de -4 kg n'est pas une garantie : chaque corps réagit différemment.</p>
+</div></section>
+
+<section><div class="large">
+ <h2>Comment ça se passe</h2>
+ <ol class="etapes">
+  <li><h3>Tu candidates</h3><p>8 étapes rapides, environ 2 minutes.</p></li>
+  <li><h3>Tu réserves ton bilan</h3><p>30 minutes ensemble pour parler de ton objectif. C'est gratuit.</p></li>
+  <li><h3>Je te confirme</h3><p>Je lis chaque candidature. Si le challenge te correspond, on lance tes 30 jours.</p></li>
+ </ol>
+</div></section>
+
+<section class="candidature" id="candidature"><div class="large"><div class="cadre">
+ <h2>Prêt à t'y tenir ?</h2>
+ <p>Réponds franchement : il n'y a pas de piège. Il y a 20 places, pour que je puisse suivre chaque personne.</p>
+ <div id="zone"><button class="bouton" type="button" data-ouvrir>Commencer le questionnaire</button></div>
+ <noscript><p><a href="https://tally.so/r/Yjr56W">Ouvrir le questionnaire</a></p></noscript>
+ <p class="note">Tes réponses servent à étudier ta candidature. Lis les <a href="conditions.html">conditions du challenge</a> et la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+</div></div></section>
+</main>
+<footer class="pied"><div class="large"><nav aria-label="Informations légales"><a href="./conditions.html">Conditions du challenge</a><a href="./confidentialite.html">Confidentialité (RGPD)</a><a href="https://www.instagram.com/antoineperrinee">Instagram</a></nav><p>Antoine Perrine, auto-entrepreneur. SIRET 988 933 743 00011. 60 rue François 1er, 75008 Paris.</p><p>Site hébergé par GitHub Pages.</p></div></footer>
+<script>
+(function(){
+  var FORMULAIRE='https://tally.so/embed/Yjr56W?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1';
+  var zone=document.getElementById('zone');
+  // Le questionnaire Tally n'est chargé qu'au clic.
+  function ouvrir(){
+    if(zone.querySelector('iframe'))return;
+    var f=document.createElement('iframe');
+    f.src=FORMULAIRE;f.title='Questionnaire de candidature au Challenge Janvier';
+    zone.replaceChildren(f);
+    var s=document.createElement('script');s.src='https://tally.so/widgets/embed.js';
+    s.onload=function(){if(window.Tally)Tally.loadEmbeds()};
+    document.body.appendChild(s);
+  }
+  document.querySelectorAll('[data-ouvrir]').forEach(function(b){b.addEventListener('click',ouvrir)});
+  addEventListener('message',function(e){
+    if(e.origin==='https://tally.so'&&typeof e.data==='string'&&e.data.indexOf('Tally.FormSubmitted')>-1)zone.scrollIntoView({block:'start'});
+  });
+})();
+</script>
+</body></html>
