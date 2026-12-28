@@ -98,3 +98,4 @@ main section{text-align:center}
 .legal .salles{list-style:none;padding:0;display:grid;gap:22px;margin:28px 0}.salles .bouton{width:100%}.salles span{display:block;margin-top:8px;color:var(--gris)}
 
 .legal .note{margin:22px 0 0}
+.pied p{font-size:11px;line-height:1.5;margin:4px 0 0}
