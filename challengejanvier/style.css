@@ -22,6 +22,8 @@ h2{font-size:clamp(34px,7vw,56px)}
 h1{position:absolute;left:0;right:0;top:78px;text-align:center;font-size:clamp(150px,45vw,330px);line-height:.95;letter-spacing:-.02em;white-space:nowrap}
 h1 .jours{position:absolute;z-index:3;left:52%;bottom:-.42em;font:400 .27em/1 Yellowtail,cursive;letter-spacing:0;text-transform:none;color:var(--vif);transform:rotate(-7deg);text-shadow:0 3px 14px #000}
 .coach{position:absolute;z-index:2;left:50%;bottom:0;height:71%;width:auto;max-width:none;transform:translateX(-46%);-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.nom{position:absolute;z-index:3;left:max(8px,calc(50% - 178px));bottom:27%;white-space:nowrap;background:var(--rouge);padding:9px 15px 8px;text-align:center;font:400 21px/1 Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;transform:rotate(-3deg);box-shadow:0 8px 18px rgba(0,0,0,.5)}
+.nom span{display:block;margin-top:4px;font:700 11px/1.1 Montserrat,sans-serif;letter-spacing:.12em}
 .accroche{position:relative;z-index:4;padding-bottom:56px;text-align:center}
 .gratuit{display:inline-block;background:var(--rouge);font:400 clamp(28px,7vw,40px)/1 Anton,Impact,sans-serif;text-transform:uppercase;padding:10px 18px;transform:rotate(-3deg);margin:-34px 0 20px}
 .accroche p{max-width:34em;margin:0 auto 24px}
@@ -83,6 +85,7 @@ main section{text-align:center}
  .scene{height:560px}
  h1{font-size:290px;top:52px}
  .coach{height:72%}
+ .nom{left:auto;right:calc(50% + 120px);font-size:28px;padding:12px 20px 11px}.nom span{font-size:14px}
  .inclus{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:none}
  .etapes{grid-template-columns:repeat(3,1fr);gap:36px}
  section{padding:60px 0}
