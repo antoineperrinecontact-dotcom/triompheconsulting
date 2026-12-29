@@ -62,7 +62,8 @@ section{padding:52px 0;overflow-x:clip}
 .barre{display:flex;font:400 17px/1 Anton,Impact,sans-serif;text-transform:uppercase}
 .barre span{flex:1;padding:11px 0;background:#23211d}
 .barre span+span{background:var(--or);color:var(--encre)}
-.resultats figcaption p{margin:0;padding:14px 14px 16px;min-height:96px}
+.resultats figcaption p{margin:0;padding:14px 14px 18px;min-height:88px}
+.resultats figcaption span{display:block;margin-top:2px;color:var(--or);font-size:19px;font-weight:700}
 .resultats figcaption b{display:block;font:400 25px/1.2 Anton,Impact,sans-serif;text-transform:uppercase}
 .resultats figcaption a{display:inline-block;padding:5px 0;color:var(--or);font-size:15px;font-weight:700}
 .resultats.actif{touch-action:pan-y;user-select:none;-webkit-user-select:none}
